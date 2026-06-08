@@ -13,10 +13,6 @@ Ensure that you have already completed the following:
 - [Worksheet 6 — AI-Driven Development and Navigation](./worksheet-6.md).
 - [Worksheet 7 — State Management and Persistence](./worksheet-7.md).
 
-## **Getting help**
-
-To get support with this worksheet, join the [Discord channel](https://portdotacdotuk-my.sharepoint.com/:b:/g/personal/mani_ghahremani_port_ac_uk/EbX583gvURRAhqsnhYqmbSEBwIFw6tXRyz_Br1GxIyE8dg) and ask your questions there. Otherwise, attend your timetabled session and ask a member of staff for help.
-
 ## **Getting started**
 
 For this worksheet, you need to start with the code from branch 8 of our [GitHub repository](https://github.com/manighahrmani/sandwich_shop/tree/8). You can either clone the repository and checkout branch 8:

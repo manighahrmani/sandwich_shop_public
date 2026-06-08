@@ -10,10 +10,6 @@ Ensure that you have already completed the following:
 - [Worksheet 3 — Stateful widgets](./worksheet-3.md).
 - [Worksheet 4 — App Architecture and Testing](./worksheet-4.md).
 
-## **Getting help**
-
-To get support with this worksheet, join the [Discord channel](https://portdotacdotuk-my.sharepoint.com/:b:/g/personal/mani_ghahremani_port_ac_uk/EbX583gvURRAhqsnhYqmbSEBwIFw6tXRyz_Br1GxIyE8dg) and ask your questions there. Otherwise, attend your timetabled session and ask a member of staff for help.
-
 ## **Getting started**
 
 ⚠️ Recall that the first exercise from worksheet 3 required you to create a README.md file for your project. Hopefully you have managed to finish this task. Before we begin, compare your README with [the model README file that we have provided in branch 4](https://github.com/manighahrmani/sandwich_shop/blob/4/README.md).

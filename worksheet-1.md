@@ -6,10 +6,6 @@ Ensure that you have already completed the following:
 
 - [Worksheet 0 — Introduction to Dart, Git and GitHub](./worksheet-0.md).
 
-## **Getting help**
-
-To get support with this worksheet, join the [Discord channel](https://portdotacdotuk-my.sharepoint.com/:b:/g/personal/mani_ghahremani_port_ac_uk/EbX583gvURRAhqsnhYqmbSEBwIFw6tXRyz_Br1GxIyE8dg) and ask your questions there. Otherwise, attend your timetabled session and ask a member of staff for help.
-
 ## **Set up your development environment**
 
 We first need to ensure all the necessary tools are installed on your computer. You can use Firebase Studio (a free browser-based IDE), the university computers, or your personal Mac or Windows computer. Skip to the section that matches your choice.

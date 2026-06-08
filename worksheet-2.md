@@ -7,10 +7,6 @@ Ensure that you have already completed the following:
 - [Worksheet 0 — Introduction to Dart, Git and GitHub](./worksheet-0.md).
 - [Worksheet 1 — Introduction to Flutter](./worksheet-1.md).
 
-## **Getting help**
-
-To get support with this worksheet, join the [Discord channel](https://portdotacdotuk-my.sharepoint.com/:b:/g/personal/mani_ghahremani_port_ac_uk/EbX583gvURRAhqsnhYqmbSEBwIFw6tXRyz_Br1GxIyE8dg) and ask your questions there. Otherwise, attend your timetabled session and ask a member of staff for help.
-
 ## **Getting started**
 
 For this worksheet, you can start with the code from branch 1 of our [GitHub repository](https://github.com/manighahrmani/sandwich_shop/tree/1) which should be similar to what you'd have at the end of worksheet 1. You can either clone the repository and checkout branch 1 by running the following in the terminal (skip to the `checkout` if you have already cloned our repository):

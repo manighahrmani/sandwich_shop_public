@@ -9,10 +9,6 @@ Ensure that you have already completed the following:
 - [Worksheet 2 — Stateless Widgets](./worksheet-2.md).
 - [Worksheet 3 — Stateful widgets](./worksheet-3.md).
 
-## **Getting help**
-
-To get support with this worksheet, join the [Discord channel](https://portdotacdotuk-my.sharepoint.com/:b:/g/personal/mani_ghahremani_port_ac_uk/EbX583gvURRAhqsnhYqmbSEBwIFw6tXRyz_Br1GxIyE8dg) and ask your questions there. Otherwise, attend your timetabled session and ask a member of staff for help.
-
 ## **Introduction to App Architecture**
 
 As your app grows, it's important to have a clear and organised structure. Generally speaking, we need to organise our code into different layers, each with its own responsibility.
